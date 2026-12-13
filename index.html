@@ -1,0 +1,77 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Minty Calcify 🍃</title>
+    <link rel="stylesheet" href="./style.css">
+    <script src="./script.js" defer></script>
+</head>
+<body>
+
+<main class="calculator">
+
+    <header>
+        <h1>🍃 Minty Calcify</h1>
+        <p>Your Cute Calculation Buddy</p>
+    </header>
+
+    <section class="display">
+        <div id="previous"></div>
+        <div id="current">0</div>
+    </section>
+
+    <section class="buttons">
+
+        <button data-action="clear" class="special">AC</button>
+        <button data-action="delete" class="special">DEL</button>
+        <button data-insert="(" class="special">(</button>
+        <button data-insert=")" class="special">)</button>
+
+        <button data-number="7">7</button>
+        <button data-number="8">8</button>
+        <button data-number="9">9</button>
+        <button data-action="operator" data-value="/" class="operator">÷</button>
+
+        <button data-number="4">4</button>
+        <button data-number="5">5</button>
+        <button data-number="6">6</button>
+        <button data-action="operator" data-value="*" class="operator">×</button>
+
+        <button data-number="1">1</button>
+        <button data-number="2">2</button>
+        <button data-number="3">3</button>
+        <button data-action="operator" data-value="-" class="operator">−</button>
+
+        <button data-action="percent" class="special">%</button>
+        <button data-number="0">0</button>
+        <button data-action="decimal">.</button>
+        <button data-action="operator" data-value="+" class="operator">+</button>
+
+        <button data-action="sqrt" class="special">√</button>
+        <button data-action="square" class="special">x²</button>
+        <button data-action="power" class="special">xʸ</button>
+        <button data-action="sign" class="special">+/-</button>
+
+        <button data-action="calculate" class="equal">=</button>
+
+    </section>
+
+    <section class="history">
+
+        <div class="history-heading">
+            <h3>📝 Calculation History</h3>
+            <button id="clearHistory">Clear</button>
+        </div>
+
+        <ul id="historyList"></ul>
+
+    </section>
+
+    <footer>Made with 💚 and a little magic!</footer>
+
+</main>
+
+</body>
+</html>
